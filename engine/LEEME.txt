@@ -1,0 +1,4 @@
+Coloca aqui el motor fpkg publicado:
+  engine\fpkg-cli.exe  (y el contenido de la carpeta publish)
+  engine\sony-sdk\toolchain\prospero-pub-cmd.exe ...  (para el motor Sony SDK)
+Ver README.txt, PASO 1 y 2.
